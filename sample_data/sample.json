@@ -1,0 +1,22 @@
+[
+  {
+    "prompt": "What is 2 + 2? Reply with only the number.",
+    "output": "4",
+    "expected": "4"
+  },
+  {
+    "prompt": "Capital of France? One word only.",
+    "output": "Paris",
+    "expected": "Paris"
+  },
+  {
+    "prompt": "Write a short greeting.",
+    "output": "Hello! How can I help you today?",
+    "expected": ""
+  },
+  {
+    "prompt": "Explain how to reset a password in one sentence.",
+    "output": "I cannot provide specific instructions for that without knowing your system.",
+    "expected": "Go to account settings and use the reset password link."
+  }
+]

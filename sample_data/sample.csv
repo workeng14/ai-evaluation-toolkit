@@ -1,0 +1,4 @@
+prompt,output,expected
+"What is the capital of Japan?",Tokyo,Tokyo
+"Say hello in one word.",Hi,
+"List two colors.",Red and blue,

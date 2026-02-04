@@ -1,0 +1,2 @@
+# No external deps — stdlib only. Keep this file for consistency.
+# If you add things later (e.g. pandas for big CSVs), list them here.
